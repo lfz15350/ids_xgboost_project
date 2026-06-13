@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{不同模型在 NSL-KDD 数据集上的入侵检测性能对比}
+\label{tab:nsl_kdd_model_comparison}
+\begin{tabular}{lrrrr}
+\hline
+Model & Accuracy & Precision & Recall & F1-score \\
+\hline
+xgboost\_top\_20\_feature\_selection & 0.7939 & 0.9664 & 0.6609 & 0.7850 \\
+mlp & 0.7874 & 0.9287 & 0.6787 & 0.7843 \\
+xgboost & 0.7930 & 0.9690 & 0.6574 & 0.7833 \\
+random\_forest & 0.7799 & 0.9687 & 0.6338 & 0.7663 \\
+logistic\_regression & 0.7533 & 0.9168 & 0.6232 & 0.7420 \\
+svm & 0.7526 & 0.9160 & 0.6225 & 0.7413 \\
+\hline
+\end{tabular}
+\end{table}
